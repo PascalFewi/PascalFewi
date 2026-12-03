@@ -4,7 +4,7 @@
 
 - 🎓 **Studying:** Computer Science Master's at ETH Zürich, focusing on computer vision and machine learning.
 - 🤖 **Robotics:** Computer vision engineer at [NomadZ](https://github.com/nomadz-ethz), ETH's RoboCup team. I generate synthetic training data for object detection on our Booster K1 humanoids.
-- 📂 **Building:** Leading Novalis, an AI compliance assistant that answers questions from a company's own documents, with sources, and runs fully on-premise. Currently in pilot.
+- 📂 **Building:** Leading [Novalis](https://mnemic.ch/de/novalis), an AI compliance assistant that answers questions from a company's own documents, with sources, and runs fully on-premise. Currently in pilot.
 - ⚽ **Previously:** Data science intern in UEFA's Women's Football Development unit, where I built the team's data warehouse, automated data cleaning and reporting for senior management, and developed predictive models such as match attendance forecasts.
 - 💻 **Side projects:** Mostly about my favorite sports (football / cycling) or web apps. That's me on the bike 👉
 
@@ -27,10 +27,7 @@ Cycling 🚴 :
   
 - 🚧 **VeloPose** – Bike fitting from a single video. Grew out of my bachelor thesis *"Monocular Pose Estimation for Bike Fitting"* at ETH's Visual Learning Group: I collected test data in a professional bike-fitting setup, and benchmarked lightweight 2D pose estimation models on how well they recover the joint angles that matter for a fit, not just on keypoint error. Now turning it into a tool: upload a clip of yourself riding, get a joint-angle analysis and a PDF report. Repo and live app coming soon.
  
-- 🚧 **KOM QOM** – Explore Strava segments on an interactive map. 
-  Find segments by panning/zooming, see stats (length, grade, elevation, KOM times) 
-  and difficulty scores based on a physics model.
-  [GitHub Repo](https://github.com/PascalFewi/komqom) | [Live App](https://komqom.app) App is under construction right now, as Strava has removed the `/exploreSegments` endpoint in september 2026 ... 😤 )
+- 🟢 **KOM QOM** – Find the Strava KOMs/QOMs you could actually take. Syncs your rides and ranks every segment you've ridden by how beatable it is, using a physics model that simulates the required power along the elevation profile and compares it to a reference rider or your own power curve. Map, sortable tables, favourites and area search. Runs on Cloudflare Workers + D1 with the Strava API. [GitHub Repo](https://github.com/PascalFewi/komqom) | [Live App](https://komqom.app)
 
   
 Football ⚽ :
